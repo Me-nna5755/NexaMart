@@ -1,36 +1,111 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NexaMart 🛍️
+### Shop Smart. Live Better.
 
-## Getting Started
+NexaMart is a modern e-commerce web application designed to provide a smooth, user-friendly, and responsive online shopping experience.
 
-First, run the development server:
+Explore products, discover categories, manage your shopping cart, and enjoy a seamless shopping journey.
+
+## ✨ Features
+
+- **Modern UI:** Clean and responsive shopping interface.
+- **Authentication:** User login and account management with Firebase.
+- **Product Catalog:** Browse products and explore product details.
+- **Shopping Cart:** Add products and manage cart items.
+- **Product Search:** Search and discover products.
+- **User Profile:** Manage your personal account.
+- **My Orders:** View your order history.
+- **AI Chatbot:** Interactive shopping assistant.
+- **Responsive Design:** Optimized for different screen sizes.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React framework |
+| React | UI development |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling |
+| Firebase | Authentication and Firestore |
+| Zustand | State management |
+| React Toastify | Notifications |
+| Lucide React | Icons |
+| pnpm | Package management |
+
+## 📸 Project Preview
+
+### Homepage
+![NexaMart Hero](public/hero/NexaMart%20Modern%20E-Commerce%20Showcase.png)
+
+### Product Showcase
+![NexaMart Products](public/hero/NexaMart%20Luxury%20Product%20Showcase.png)
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Me-nna5755/NexaMart.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Navigate to the project directory
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+cd NexaMart
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 3. Install dependencies
 
-## Learn More
+```bash
+pnpm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 4. Configure Firebase
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Create your Firebase project and configure the required environment variables according to the Firebase configuration used in `src/lib/firebase.ts`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Do not expose private credentials or commit your `.env.local` file.
 
-## Deploy on Vercel
+### 5. Run the development server
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+pnpm dev
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📁 Project Structure
+
+```text
+NexaMart/
+├── public/
+│   ├── hero/
+│   └── logo.png
+├── src/
+│   ├── app/
+│   │   ├── api/
+│   │   ├── cart/
+│   │   ├── login/
+│   │   ├── my-orders/
+│   │   ├── products/
+│   │   └── profile/
+│   ├── components/
+│   ├── data/
+│   ├── lib/
+│   ├── providers/
+│   ├── stores/
+│   └── types.ts
+├── package.json
+└── README.md
+```
+
+## 👩‍💻 Author
+
+**MennatAllah Ahmed**
+
+- GitHub: [@Me-nna5755](https://github.com/Me-nna5755)
+- Project Repository: [NexaMart](https://github.com/Me-nna5755/NexaMart)
+
+---
+
+⭐ If you like this project, consider giving it a star!
+
