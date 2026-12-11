@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
     import { useState } from "react";
     import Image from "next/image";
@@ -222,7 +222,7 @@
                         <div className="px-5 py-10 text-center">
                             <Bell className="mx-auto h-8 w-8 text-[#F4C542]" />
                             <p className="mt-3 text-sm font-semibold text-[#142B4A]"> No notifications yet </p>
-                            <p className="mt-1 text-xs text-[#68778B]">  We'll let you know when something happens.  </p>
+                            <p className="mt-1 text-xs text-[#68778B]">  We&apos;ll let you know when something happens.  </p>
                         </div>
                         )}
                     </div>
